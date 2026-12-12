@@ -14,7 +14,7 @@
 <!-- LATEST_VERSIONS_START -->
 | 产品 | 最新版本 | 发布日期 | 下载 |
 |------|---------|----------|------|
-| **Claude Code CLI** | `v2.1.345` | 2026-12-11 | [Release](../../releases/tag/v2.1.345) |
+| **Claude Code CLI** | `v2.1.346` | 2026-12-12 | [Release](../../releases/tag/v2.1.346) |
 | **Claude Desktop App** | `v19.9903.1` | 2026-12-11 | [Release](../../releases/tag/desktop-v19.9903.1) |
 <!-- LATEST_VERSIONS_END -->
 
